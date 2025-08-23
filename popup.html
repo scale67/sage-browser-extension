@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sage AI Chat</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <div class="header-content">
+        <div class="logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z" fill="currentColor"/>
+            <circle cx="12" cy="10" r="2" fill="currentColor"/>
+            <circle cx="8" cy="10" r="1" fill="currentColor"/>
+            <circle cx="16" cy="10" r="1" fill="currentColor"/>
+          </svg>
+          <h1>Sage AI Chat</h1>
+        </div>
+        <div class="status-indicator" id="status-indicator">
+          <div class="status-dot"></div>
+          <span id="status-text">Ready</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="popup-main">
+      <div class="feature-section">
+        <h2>Chat with Sage Content</h2>
+        <p>Click the floating chat icon on Sage websites to start an AI-powered conversation about the page content.</p>
+        
+        <div class="feature-grid">
+          <div class="feature-item">
+            <div class="feature-icon">🔍</div>
+            <h3>Analyze Sage Content</h3>
+            <p>Get insights and summaries of Sage platform content</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">💬</div>
+            <h3>Ask Questions</h3>
+            <p>Ask specific questions about Sage features and content</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">📚</div>
+            <h3>Learn More</h3>
+            <p>Get explanations about Sage products and features</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="current-page-section" id="current-page-section">
+        <h3>Current Page</h3>
+        <div class="page-info" id="page-info">
+          <div class="page-title" id="page-title">Loading...</div>
+          <div class="page-url" id="page-url"></div>
+        </div>
+        <button class="action-btn primary" id="open-chat-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z" fill="currentColor"/>
+          </svg>
+          Open Chat
+        </button>
+      </div>
+
+      <div class="settings-section">
+        <h3>Settings</h3>
+        <div class="setting-item">
+          <label for="api-key-input">AI API Key (Optional)</label>
+          <div class="input-group">
+            <input type="password" id="api-key-input" placeholder="Enter your API key for enhanced features">
+            <button class="action-btn secondary" id="save-api-key">Save</button>
+          </div>
+          <small>For demo purposes, the extension works without an API key using mock responses.</small>
+        </div>
+      </div>
+    </main>
+
+    <footer class="popup-footer">
+      <div class="footer-links">
+        <a href="#" id="help-link">Help</a>
+        <a href="#" id="feedback-link">Feedback</a>
+        <span class="version">v1.0.0</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

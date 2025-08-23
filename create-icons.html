@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sage Extension Icon Generator</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .icon-container { margin: 20px 0; }
+        canvas { border: 1px solid #ccc; margin: 10px; }
+        button { padding: 10px 20px; margin: 5px; background: #667eea; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #5a6fd8; }
+    </style>
+</head>
+<body>
+    <h1>Sage Extension Icon Generator</h1>
+    <p>Click the button below to generate and download extension icons:</p>
+    
+    <div class="icon-container">
+        <canvas id="canvas16" width="16" height="16"></canvas>
+        <canvas id="canvas32" width="32" height="32"></canvas>
+        <canvas id="canvas48" width="48" height="48"></canvas>
+        <canvas id="canvas128" width="128" height="128"></canvas>
+    </div>
+    
+    <button onclick="generateIcons()">Generate Icons</button>
+    <button onclick="downloadAll()">Download All Icons</button>
+    
+    <script>
+        function drawIcon(canvas, size) {
+            const ctx = canvas.getContext('2d');
+            
+            // Create gradient background
+            const gradient = ctx.createLinearGradient(0, 0, size, size);
+            gradient.addColorStop(0, '#667eea');
+            gradient.addColorStop(1, '#764ba2');
+            
+            // Draw circular background
+            ctx.fillStyle = gradient;
+            ctx.beginPath();
+            ctx.arc(size/2, size/2, size/2, 0, 2 * Math.PI);
+            ctx.fill();
+            
+            // Draw chat bubble
+            ctx.fillStyle = 'white';
+            const bubbleSize = size * 0.6;
+            const x = size * 0.2;
+            const y = size * 0.15;
+            
+            // Main bubble
+            ctx.fillRect(x, y, bubbleSize, bubbleSize * 0.7);
+            
+            // Bubble tail
+            ctx.beginPath();
+            ctx.moveTo(x, y + bubbleSize * 0.7);
+            ctx.lineTo(x + bubbleSize * 0.2, y + bubbleSize * 0.7);
+            ctx.lineTo(x, y + bubbleSize * 0.9);
+            ctx.fill();
+            
+            // Draw dots
+            ctx.fillStyle = '#667eea';
+            const dotSize = Math.max(1, size * 0.08);
+            const dotY = y + bubbleSize * 0.35;
+            
+            for (let i = 0; i < 3; i++) {
+                ctx.beginPath();
+                ctx.arc(x + bubbleSize * 0.25 + i * bubbleSize * 0.2, dotY, dotSize, 0, 2 * Math.PI);
+                ctx.fill();
+            }
+        }
+        
+        function generateIcons() {
+            const sizes = [16, 32, 48, 128];
+            sizes.forEach(size => {
+                const canvas = document.getElementById(`canvas${size}`);
+                drawIcon(canvas, size);
+            });
+        }
+        
+        function downloadCanvas(canvas, filename) {
+            const link = document.createElement('a');
+            link.download = filename;
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+        }
+        
+        function downloadAll() {
+            const sizes = [16, 32, 48, 128];
+            sizes.forEach(size => {
+                const canvas = document.getElementById(`canvas${size}`);
+                downloadCanvas(canvas, `icon${size}.png`);
+            });
+        }
+        
+        // Generate icons on page load
+        window.onload = generateIcons;
+    </script>
+</body>
+</html>
