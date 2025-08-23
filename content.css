@@ -7,11 +7,11 @@
   right: 20px;
   width: 60px;
   height: 60px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #00D639 0%, #00B32E 100%);
   border-radius: 50%;
   cursor: pointer;
   z-index: 2147483647;
-  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+  box-shadow: 0 4px 20px rgba(0, 214, 57, 0.4);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   display: flex;
   align-items: center;
@@ -21,11 +21,11 @@
 
 #sage-floating-icon:hover {
   transform: scale(1.1);
-  box-shadow: 0 6px 25px rgba(102, 126, 234, 0.6);
+  box-shadow: 0 6px 25px rgba(0, 214, 57, 0.6);
 }
 
 #sage-floating-icon.sage-chat-open {
-  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  background: linear-gradient(135deg, #00B32E 0%, #00D639 100%);
   transform: scale(0.95);
 }
 
@@ -66,7 +66,7 @@
 
 /* Chat Header */
 .sage-chat-header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #00D639 0%, #00B32E 100%);
   color: white;
   padding: 16px 20px;
   display: flex;
@@ -154,7 +154,7 @@
 }
 
 .sage-user-message .sage-message-content {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #00D639 0%, #00B32E 100%);
   color: white;
   border-bottom-right-radius: 6px;
 }
@@ -230,7 +230,7 @@
 }
 
 #sage-chat-input:focus {
-  border-color: #667eea;
+  border-color: #00D639;
   background: white;
 }
 
@@ -243,7 +243,7 @@
   height: 44px;
   border: none;
   border-radius: 12px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #00D639 0%, #00B32E 100%);
   color: white;
   cursor: pointer;
   display: flex;
@@ -255,7 +255,7 @@
 
 .sage-send-btn:hover {
   transform: scale(1.05);
-  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 214, 57, 0.4);
 }
 
 .sage-send-btn:active {

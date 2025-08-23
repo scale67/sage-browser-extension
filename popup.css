@@ -25,7 +25,7 @@ body {
 
 /* Header */
 .popup-header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #00D639 0%, #00B32E 100%);
   color: white;
   padding: 20px;
 }
@@ -60,7 +60,7 @@ body {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #4ade80;
+  background: #00D639;
   animation: pulse 2s infinite;
 }
 
@@ -112,7 +112,7 @@ body {
 .feature-item:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  border-color: #667eea;
+  border-color: #00D639;
 }
 
 .feature-icon {
@@ -203,8 +203,8 @@ body {
 
 .input-group input:focus {
   outline: none;
-  border-color: #667eea;
-  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  border-color: #00D639;
+  box-shadow: 0 0 0 3px rgba(0, 214, 57, 0.1);
 }
 
 .setting-item small {
@@ -230,14 +230,14 @@ body {
 }
 
 .action-btn.primary {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #00D639 0%, #00B32E 100%);
   color: white;
   width: 100%;
 }
 
 .action-btn.primary:hover {
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 214, 57, 0.4);
 }
 
 .action-btn.secondary {
@@ -276,7 +276,7 @@ body {
 }
 
 .footer-links a:hover {
-  color: #667eea;
+  color: #00D639;
 }
 
 .version {
@@ -299,7 +299,7 @@ body {
   height: 16px;
   margin: -8px 0 0 -8px;
   border: 2px solid #e2e8f0;
-  border-top-color: #667eea;
+  border-top-color: #00D639;
   border-radius: 50%;
   animation: spin 1s linear infinite;
 }
@@ -348,7 +348,7 @@ body {
   }
 
   .feature-item:hover {
-    border-color: #667eea;
+    border-color: #00D639;
   }
 
   .feature-item h3 {
@@ -379,7 +379,7 @@ body {
   }
 
   .input-group input:focus {
-    border-color: #667eea;
+    border-color: #00D639;
   }
 
   .action-btn.secondary {
